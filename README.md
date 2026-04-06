@@ -1,16 +1,15 @@
-## Hi there 👋
+# Suho Lee
 
-<!--
-**TonyLee0112/TonyLee0112** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.S. student in Artificial Intelligence at Kyung Hee University  
+B.S. in Electronic Engineering  
+PerCV Lab  
 
-Here are some ideas to get you started:
+My research interests include 3D vision and generative AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+- 3D generative modeling
+- Efficient latent representations
+
+## Links
+- Website: https://TonyLee0112.github.io/
+- Email: shb06129@khu.ac.kr
